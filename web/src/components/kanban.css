@@ -1,0 +1,27 @@
+.page{padding:16px;background:#0f172a;min-height:100vh;color:#e2e8f0}
+.toolbar{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.toolbar h1{font-size:20px;margin:0}
+.toolbar button{background:#22c55e;border:none;color:#0f172a;padding:8px 12px;border-radius:6px;cursor:pointer}
+.board{display:flex;gap:12px;overflow:auto}
+.column{background:#111827;border:1px solid #1f2937;border-radius:8px;padding:10px;min-width:280px;max-width:320px;display:flex;flex-direction:column}
+.column.drag-over{outline:2px dashed #60a5fa}
+.column-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.column-head h2{font-size:16px;margin:0}
+.column-head .spacer{flex:1}
+.column .small{padding:4px 8px;border:none;border-radius:6px;background:#374151;color:#e5e7eb;cursor:pointer}
+.column .small.danger{background:#ef4444;color:#fff}
+.tasks{display:flex;flex-direction:column;gap:8px}
+.task-card{background:#0b1220;border:1px solid #1e293b;border-radius:8px;padding:10px}
+.task-card.dragging{box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.task-title{font-weight:600;margin-bottom:6px}
+.task-desc{font-size:12px;color:#94a3b8;margin-bottom:8px}
+.task-meta{display:flex;gap:8px;font-size:12px;margin-bottom:8px}
+.pill{padding:2px 6px;border-radius:9999px;background:#334155}
+.pill.low{background:#10b981;color:#052e1a}
+.pill.medium{background:#f59e0b;color:#3b2a06}
+.pill.high{background:#ef4444;color:#3f0a0a}
+.due{color:#cbd5e1}
+.task-actions{display:flex;gap:8px}
+.task-actions button{padding:6px 10px;border:none;border-radius:6px;cursor:pointer;background:#1f2937;color:#e5e7eb}
+.task-actions .danger{background:#ef4444;color:#fff}
+.error{color:#ef4444}
